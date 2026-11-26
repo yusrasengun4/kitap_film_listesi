@@ -13,6 +13,7 @@ Okuduğum/okumak istediğim kitapları ve izlediğim/izlemek istediğim filmleri
 - Profil sayfası: en yüksek puanlı kitaplar ve filmler
 
 ## Ekran Görüntüleri
+<img width="617" height="417" alt="image" src="https://github.com/user-attachments/assets/a4121916-23b9-4a8a-a024-821bcfb10405" />
 <img width="1353" height="801" alt="Ekran görüntüsü 2026-11-09 221126" src="https://github.com/user-attachments/assets/255764cb-4a7d-4c67-9da4-15e4d91c497d" />
 <img width="1382" height="856" alt="Ekran görüntüsü 2026-11-09 221138" src="https://github.com/user-attachments/assets/bce2e986-4650-47bc-97c0-73e3e434eedb" />
 <img width="1411" height="869" alt="image" src="https://github.com/user-attachments/assets/ea343fca-f58c-46ed-8194-0ca69922acbd" />
